@@ -1,0 +1,97 @@
+.task {
+  background: white;
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  cursor: grab;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.task:hover {
+  border-color: #0079bf;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.task--dragging {
+  opacity: 0.5;
+  transform: rotate(5deg);
+  cursor: grabbing;
+  z-index: 1000;
+  position: relative;
+}
+
+.task--drag-over {
+  border-color: #0079bf;
+  background-color: #f4f8ff;
+}
+
+.task__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.task__title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #172b4d;
+  line-height: 1.4;
+  flex: 1;
+  word-wrap: break-word;
+}
+
+.task__actions {
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.task:hover .task__actions {
+  opacity: 1;
+}
+
+.task__button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  min-width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.task__button--move {
+  color: #0079bf;
+  background-color: #f4f8ff;
+}
+
+.task__button--move:hover {
+  background-color: #0079bf;
+  color: white;
+}
+
+.task__button--delete {
+  color: #b04632;
+  background-color: #fdf2f0;
+}
+
+.task__button--delete:hover {
+  background-color: #b04632;
+  color: white;
+}
+
+.task__button:active {
+  transform: scale(0.95);
+}
+

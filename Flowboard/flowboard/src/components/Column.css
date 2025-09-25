@@ -1,0 +1,91 @@
+.column {
+  background-color: #f4f5f7;
+  border-radius: 12px;
+  padding: 16px;
+  width: 100%;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.column--drag-over {
+  border-color: #0079bf;
+  background-color: #e4f0f6;
+  transform: scale(1.02);
+}
+
+.column__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #ddd;
+}
+
+.column__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #172b4d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.column__count {
+  background-color: #ddd;
+  color: #172b4d;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+
+.column__tasks {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.column__empty {
+  text-align: center;
+  color: #6b778c;
+  font-style: italic;
+  padding: 20px;
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+/* Column-specific styling */
+.column[data-column="todo"] .column__title {
+  color: #b04632;
+}
+
+.column[data-column="todo"] .column__count {
+  background-color: #fdf2f0;
+  color: #b04632;
+}
+
+.column[data-column="inprogress"] .column__title {
+  color: #f2994a;
+}
+
+.column[data-column="inprogress"] .column__count {
+  background-color: #fef8f0;
+  color: #f2994a;
+}
+
+.column[data-column="done"] .column__title {
+  color: #27ae60;
+}
+
+.column[data-column="done"] .column__count {
+  background-color: #f0f8f4;
+  color: #27ae60;
+}
+

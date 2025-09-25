@@ -1,0 +1,50 @@
+.filter {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.filter__label {
+  font-weight: 600;
+  color: #172b4d;
+  font-size: 14px;
+}
+
+.filter__options {
+  display: flex;
+  gap: 8px;
+}
+
+.filter__option {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #6b778c;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter__option:hover {
+  border-color: #0079bf;
+  color: #0079bf;
+}
+
+.filter__option--active {
+  background-color: #0079bf;
+  color: white;
+  border-color: #0079bf;
+}
+
+.filter__option--active:hover {
+  background-color: #005a8b;
+  border-color: #005a8b;
+}
+
